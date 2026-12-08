@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SalesIQ | Predictive Analytics</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-icon">S</div>
+            SalesIQ
+        </div>
+
+        <span class="nav-label">PREDICTIVE ANALYTICS</span>
+    </nav>
+
+    <main class="main-container">
+
+        <section class="hero">
+            <span class="tag">MACHINE LEARNING POWERED</span>
+
+            <h1>Predict your next<br>
+                <span>sales breakthrough.</span>
+            </h1>
+
+            <p>
+                Understand the potential impact of your advertising
+                investments with intelligent sales predictions.
+            </p>
+        </section>
+
+        <section class="prediction-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Advertising Forecast</h2>
+                    <p>Enter your campaign investment details</p>
+                </div>
+
+                <span class="status">
+                    <span class="dot"></span>
+                    Model Active
+                </span>
+            </div>
+
+            <form method="POST">
+
+                <div class="input-grid">
+
+                    <div class="input-group">
+                        <label for="tv">TV Advertising</label>
+                        <span class="description">Television campaign spend</span>
+
+                        <div class="input-wrapper">
+                            <input type="number" id="tv" name="tv"
+                                   min="0" step="any" required
+                                   placeholder="150">
+                            <span>Budget</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="radio">Radio Advertising</label>
+                        <span class="description">Radio campaign spend</span>
+
+                        <div class="input-wrapper">
+                            <input type="number" id="radio" name="radio"
+                                   min="0" step="any" required
+                                   placeholder="25">
+                            <span>Budget</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label for="newspaper">Newspaper Advertising</label>
+                        <span class="description">Print media campaign spend</span>
+
+                        <div class="input-wrapper">
+                            <input type="number" id="newspaper" name="newspaper"
+                                   min="0" step="any" required
+                                   placeholder="30">
+                            <span>Budget</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="submit">
+                    Generate Sales Forecast
+                    <span>→</span>
+                </button>
+
+            </form>
+
+            {% if prediction is not none %}
+            <div class="result-card">
+                <div>
+                    <span class="result-label">PREDICTED SALES</span>
+                    <h2>{{ prediction }}</h2>
+                    <p>Estimated sales from your advertising inputs</p>
+                </div>
+
+                <div class="result-icon">↗</div>
+            </div>
+            {% endif %}
+
+        </section>
+
+        <section class="info-grid">
+
+            <div class="info-card">
+                <span class="info-icon">◎</span>
+                <h3>Data-driven</h3>
+                <p>Predictions generated using trained Linear Regression.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">⌁</span>
+                <h3>Instant forecast</h3>
+                <p>Explore sales estimates with different budget combinations.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="info-icon">▤</span>
+                <h3>Three channels</h3>
+                <p>Analyze TV, Radio and Newspaper advertising together.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            SALESIQ · MACHINE LEARNING PROJECT
+        </footer>
+
+    </main>
+
+</body>
+</html>
