@@ -1,14 +1,14 @@
-# 📊 Sales Prediction Using Python
+# Sales Prediction Using Python
 
 A Machine Learning project developed as part of the **CodeAlpha Data Science Internship**, focused on predicting sales based on advertising expenditure across TV, Radio, and Newspaper platforms.
 
-## 🚀 Project Overview
+## Project Overview
 
 Sales Prediction explores the relationship between advertising investments and product sales using historical data.
 
 This project uses **Linear Regression** to predict sales based on advertising budgets and includes an interactive web application developed using Flask.
 
-## ✨ Features
+## Features
 
 - Exploratory Data Analysis (EDA)
 - Data visualization and correlation analysis
@@ -17,7 +17,7 @@ This project uses **Linear Regression** to predict sales based on advertising bu
 - Interactive sales prediction through Flask
 - Responsive and user-friendly web interface
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -29,7 +29,7 @@ This project uses **Linear Regression** to predict sales based on advertising bu
 - HTML
 - CSS
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 CodeAlpha_SalesPrediction/
@@ -53,7 +53,7 @@ CodeAlpha_SalesPrediction/
 
 > The `venv/` virtual environment is excluded from version control using `.gitignore`.
 
-## 📈 Machine Learning Workflow
+## Machine Learning Workflow
 
 1. Load and explore the advertising dataset.
 2. Perform exploratory data analysis.
@@ -64,7 +64,7 @@ CodeAlpha_SalesPrediction/
 7. Evaluate model performance.
 8. Integrate predictions into a Flask web application.
 
-## 📊 Model Performance
+## Model Performance
 
 | Metric | Result |
 |---|---:|
@@ -74,13 +74,13 @@ CodeAlpha_SalesPrediction/
 
 The model achieved an R² score of approximately **89.94%** on the test dataset.
 
-## 🖥️ Application Preview
+## Application Preview
 
 ![Sales Prediction Dashboard](screenshots/sales-prediction-dashboard.png)
 
 The web application allows users to enter advertising budgets for TV, Radio, and Newspaper and generate estimated sales predictions.
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -124,7 +124,7 @@ Open your browser and visit:
 
 `http://127.0.0.1:5001`
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 - Understanding supervised machine learning and regression.
 - Performing exploratory data analysis.
@@ -132,14 +132,14 @@ Open your browser and visit:
 - Building interactive machine learning applications using Flask.
 - Integrating machine learning with frontend interfaces.
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Compare multiple regression algorithms.
 - Improve model performance through feature engineering.
 - Add interactive visualization dashboards.
 - Explore advanced regression techniques.
 
-## 👩‍💻 Author
+## Author
 
 **Mahi Gupta**
 
